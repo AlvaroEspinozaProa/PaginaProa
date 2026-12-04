@@ -533,6 +533,16 @@ document.addEventListener("DOMContentLoaded", async () => {
             : `<i class="fa-solid fa-bars"></i>`;
     });
 
+    // Mantener sincronizado el menú al pasar de móvil a escritorio.
+    window.addEventListener("resize", () => {
+        if (window.innerWidth > 1100 && navElement.classList.contains("nav-open")) {
+            navElement.classList.remove("nav-open");
+            toggleBtn.setAttribute("aria-expanded", "false");
+            toggleBtn.setAttribute("aria-label", t("nav.open_menu", idiomaActual));
+            toggleBtn.innerHTML = `<i class="fa-solid fa-bars"></i>`;
+        }
+    });
+
     // Cerrar desplegables al hacer clic afuera
     document.addEventListener("click", (e) => {
         const openDropdown = document.querySelector(".nav-dropdown-menu.is-open");
@@ -564,6 +574,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                 toggleBtn.setAttribute("aria-expanded", "false");
                 toggleBtn.setAttribute("aria-label", t("nav.open_menu", idiomaActual));
                 toggleBtn.innerHTML = `<i class="fa-solid fa-bars"></i>`;
+                toggleBtn.focus();
             }
         }
     });

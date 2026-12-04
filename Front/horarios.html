@@ -141,6 +141,7 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="mobile.css">
 </head>
 <body class="tablon-body">
 
@@ -199,7 +200,7 @@
                     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-bottom: 15px;">
                        
                         <div class="tablon-form-group">
-                            <label>1. Día de la Semana *</label>
+                            <label for="g-dia">1. Día de la Semana *</label>
                             <select id="g-dia" required>
                                 <option value="lunes">Lunes</option>
                                 <option value="martes">Martes</option>
@@ -210,7 +211,7 @@
                         </div>
 
                         <div class="tablon-form-group">
-                            <label>2. Tipo de Bloque *</label>
+                            <label for="g-tipo-bloque">2. Tipo de Bloque *</label>
                             <select id="g-tipo-bloque" required>
                                 <option value="materia">Materia de Clase</option>
                                 <option value="recreo">Recreo / Descanso</option>
@@ -221,12 +222,12 @@
                         </div>
 
                         <div class="tablon-form-group">
-                            <label>3. Hora de Inicio *</label>
+                            <label for="g-hora-inicio">3. Hora de Inicio *</label>
                             <input type="time" id="g-hora-inicio" required value="08:00">
                         </div>
 
                         <div id="grupo-hora-fin" class="tablon-form-group">
-                            <label>4. Hora de Fin *</label>
+                            <label for="g-hora-fin">4. Hora de Fin *</label>
                             <input type="time" id="g-hora-fin" value="10:00" required>
                         </div>
 
@@ -236,11 +237,11 @@
                         <h4 style="margin-top:0; margin-bottom: 12px; color: #0f172a; font-size: 0.95rem;">Detalles de la Materia</h4>
                         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
                             <div class="tablon-form-group">
-                                <label>Nombre de la Materia *</label>
+                                <label for="g-materia-nombre">Nombre de la Materia *</label>
                                 <input type="text" id="g-materia-nombre" placeholder="Ej: Programación / FVT">
                             </div>
                             <div class="tablon-form-group">
-                                <label>¿Tiene Profesor Asignado?</label>
+                                <label for="g-tiene-profe">¿Tiene Profesor Asignado?</label>
                                 <select id="g-tiene-profe">
                                     <option value="si">Sí, tiene profesor</option>
                                     <option value="no">No hay profesor</option>
@@ -248,14 +249,14 @@
                             </div>
                         </div>
                         <div id="grupo-profe-nombre" class="tablon-form-group" style="margin-top: 10px;">
-                            <label>Nombre del Profesor</label>
+                            <label for="g-profe-nombre">Nombre del Profesor</label>
                             <input type="text" id="g-profe-nombre" placeholder="Ej: PROF. ALVARO ESPINOZA">
                         </div>
                     </div>
 
                     <div id="seccion-recreo-datos" class="hidden" style="background: #f8fafc; padding: 20px; border-radius: 12px; border: 1px solid #e2e8f0; margin-bottom: 20px;">
                         <div class="tablon-form-group" style="margin:0;">
-                            <label>Texto descriptivo</label>
+                            <label for="g-recreo-texto">Texto descriptivo</label>
                             <input type="text" id="g-recreo-texto" value="RECREO">
                         </div>
                     </div>

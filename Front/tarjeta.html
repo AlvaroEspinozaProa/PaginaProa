@@ -103,6 +103,7 @@
         
         .hidden { display: none !important; }
     </style>
+    <link rel="stylesheet" href="mobile.css">
 </head>
 <body>
 
@@ -118,21 +119,21 @@
         <section id="seccion-formulario" class="form-section hidden">
             <form id="formulario-noticia">
                 <div class="form-group">
-                    <label>Título de la Noticia</label>
+                    <label for="form-titulo">Título de la Noticia</label>
                     <input type="text" id="form-titulo" required placeholder="Ej: Reporte Mensual de Operaciones">
                 </div>
                 <div class="form-group">
-                    <label>Resumen Corto (Se ve en la tarjeta)</label>
+                    <label for="form-resumen">Resumen Corto (Se ve en la tarjeta)</label>
                     <input type="text" id="form-resumen" required placeholder="Ej: Archivo adjunto con el balance del mes...">
                 </div>
                 <div class="form-group">
-                    <label>Subir Foto o Documento desde tu Dispositivo (Opcional)</label>
+                    <label for="form-archivo">Subir Foto o Documento desde tu Dispositivo (Opcional)</label>
                     <!-- Acepta imágenes y cualquier tipo de documento de la PC -->
                     <input type="file" id="form-archivo" accept="image/*, .pdf, .doc, .docx, .xls, .xlsx, .txt">
                     <p style="text-align: left;" class="text-muted">Si subes una foto, se verá arriba. Si subes un documento, se creará un botón de descarga.</p>
                 </div>
                 <div class="form-group">
-                    <label>Contenido Detallado</label>
+                    <label for="form-contenido">Contenido Detallado</label>
                     <textarea id="form-contenido" required rows="4" placeholder="Escribe aquí la información completa..."></textarea>
                 </div>
                 <button type="submit" class="btn-submit">Publicar en el Tablón</button>
